@@ -12,7 +12,7 @@ rgs = {
     location = "centralindia"
   }
 rg4 = {
-    name     = "rg-chor-dev-4"
+    name     = "rg-chor-dev-6"
     location = "centralindia"
   }
 }
